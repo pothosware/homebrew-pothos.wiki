@@ -2,6 +2,11 @@
 
 This tap hosts Homebrew formulas for Pothos, SoapySDR, and many hardware support modules.
 
+## Dependencies
+
+* XCode command line tools (clang, gcc, g++)
+* Install Homebrew: http://brew.sh/
+
 ## Add the tap
 
 ```
