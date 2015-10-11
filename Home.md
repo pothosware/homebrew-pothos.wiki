@@ -18,7 +18,7 @@ brew update
 
 ```
 #install pothos framework, toolkits, and GUI
-brew install pothos
+brew install --HEAD pothos
 
 #install SDR hardware support as needed
 brew install soapyremote
