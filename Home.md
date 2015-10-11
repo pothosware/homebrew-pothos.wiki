@@ -17,8 +17,14 @@ brew update
 ## Install software
 
 ```
-brew install soapysdr pothos
+#install pothos framework, toolkits, and GUI
+brew install pothos
 
-#install hardware support as needed
-brew install soapyremote soapyosmo soapyuhd soapyrtlsdr soapyhackrf soapybladerf
+#install SDR hardware support as needed
+brew install soapyremote
+brew install soapyrtlsdr
+brew install soapyhackrf
+brew install soapybladerf
+brew install soapyosmo
+brew install soapyuhd
 ```
