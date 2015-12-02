@@ -7,9 +7,10 @@ This tap hosts Homebrew formulas for Pothos, SoapySDR, and many hardware support
 * XCode command line tools (clang, gcc, g++)
 * Install Homebrew: http://brew.sh/
 
-## Add the tap
+## Add the taps
 
 ```
+brew tap audiofilter/spuc #spuce dependency
 brew tap pothosware/homebrew-pothos
 brew update
 ```
