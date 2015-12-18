@@ -19,7 +19,14 @@ brew update
 
 ```
 #install pothos framework, toolkits, and GUI
-brew install --HEAD pothos
+brew install pothosaudio
+brew install pothosblocks
+brew install pothoscomms
+brew install pothossdr
+brew install pothosgui
+brew install pothoplotters
+brew install pothoswidgets
+brew install pothospython
 
 #install SDR hardware support as needed
 brew install soapyremote
