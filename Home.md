@@ -24,7 +24,7 @@ brew install pothosblocks
 brew install pothoscomms
 brew install pothossdr
 brew install pothosgui
-brew install pothoplotters
+brew install pothosplotters
 brew install pothoswidgets
 brew install pothospython
 
