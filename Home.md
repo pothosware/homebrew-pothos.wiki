@@ -30,9 +30,11 @@ brew install pothospython
 
 #install SDR hardware support as needed
 brew install soapyremote
+brew install soapyaudio
 brew install soapyrtlsdr
 brew install soapyhackrf
 brew install soapybladerf
 brew install soapyosmo
 brew install soapyuhd
+brew install soapyredpitaya
 ```
