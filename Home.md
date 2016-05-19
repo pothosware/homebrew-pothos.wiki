@@ -37,4 +37,5 @@ brew install soapybladerf
 brew install soapyosmo
 brew install soapyuhd
 brew install soapyredpitaya
+brew install limesuite
 ```
