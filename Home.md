@@ -12,6 +12,7 @@ This tap hosts Homebrew formulas for Pothos, SoapySDR, and many hardware support
 ```
 brew tap audiofilter/spuc #spuce dependency
 brew tap pothosware/homebrew-pothos
+brew tap dholm/homebrew-sdr #other sdr apps
 brew update
 ```
 
