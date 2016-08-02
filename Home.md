@@ -41,3 +41,13 @@ brew install soapyuhd
 brew install soapyredpitaya
 brew install limesuite
 ```
+
+## Uninstall software
+
+Sometimes its necessary to uninstall everything and reinstall from scratch.
+Use the following commands to purge soapysdr and pothos packages:
+
+```
+brew uninstall --force soapysdr pothos
+brew missing | cut -f1 -d: | xargs brew remove --force
+```
