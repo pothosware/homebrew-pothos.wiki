@@ -25,10 +25,12 @@ brew install pothosblocks
 brew install pothoscomms
 brew install pothossdr
 brew install pothosgui
-brew linkapps pothosgui
 brew install pothosplotters
 brew install pothoswidgets
 brew install pothospython
+
+#create a GUI shortcut in ~/Applications
+ln -sf ~/Applications/PothosGui.app /usr/local/opt/pothosgui/PothosGui.app
 
 #install SDR hardware support as needed
 brew install soapyremote
