@@ -10,7 +10,6 @@ This tap hosts Homebrew formulas for Pothos, SoapySDR, and many hardware support
 ## Add the taps
 
 ```
-brew tap audiofilter/spuc #spuce dependency
 brew tap pothosware/homebrew-pothos
 brew tap dholm/homebrew-sdr #other sdr apps
 brew update
@@ -23,14 +22,14 @@ brew update
 brew install pothosaudio
 brew install pothosblocks
 brew install pothoscomms
-brew install pothossdr
-brew install pothosgui
+brew install pothossoapy
+brew install pothosflow
 brew install pothosplotters
 brew install pothoswidgets
 brew install pothospython
 
 #create a GUI shortcut in ~/Applications
-ln -sf ~/Applications/PothosGui.app /usr/local/opt/pothosgui/PothosGui.app
+ln -sf ~/Applications/PothosFlow.app /usr/local/opt/pothosflow/PothosFlow.app
 
 #install SDR hardware support as needed
 brew install soapyremote
