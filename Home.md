@@ -37,9 +37,12 @@ brew install soapyaudio
 brew install soapyrtlsdr
 brew install soapyhackrf
 brew install soapybladerf
+brew install soapyairspy
+brew install soapyairspyhf
 brew install soapyosmo
 brew install soapyuhd
 brew install soapyredpitaya
+brew install soapyiris
 brew install limesuite
 ```
 
