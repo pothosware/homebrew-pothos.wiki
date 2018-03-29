@@ -64,6 +64,6 @@ Sometimes its necessary to uninstall everything and reinstall from scratch.
 Use the following commands to purge soapysdr and pothos packages:
 
 ```
-brew uninstall --force soapysdr pothos
+brew uninstall --ignore-dependencies --force soapysdr pothos
 brew missing | cut -f1 -d: | xargs brew remove --force
 ```
