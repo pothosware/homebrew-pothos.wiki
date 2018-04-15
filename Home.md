@@ -46,16 +46,17 @@ brew install soapyiris
 brew install limesuite
 ```
 
-## Python3 support
+## Python2 support
 
-Both software frameworks support Python3 bindings by building with ``--with-python3``.
-SoapySDR will build both python2.7 and python3 bindings with this option.
+Python3 support is the default:
+However, both software frameworks support Python2 bindings by building with ``--with-python2``.
+SoapySDR will can both python2.7 and python3 bindings with this option.
 However, PothosPython will only build either python2.7 or python3 (but not both).
 Because we link into libpython, simultaneous bindings will cause symbol conflicts.
 
 ```
-brew install soapysdr --with-python3
-brew install pothospython --with-python3
+brew install soapysdr --with-python2
+brew install pothospython --with-python2
 ```
 
 ## Uninstall software
