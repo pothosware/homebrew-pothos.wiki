@@ -29,7 +29,7 @@ brew install pothoswidgets
 brew install pothospython
 
 #create a GUI shortcut in ~/Applications
-ln -sf /usr/local/opt/pothosflow/PothosFlow.app ~/Applications/PothosFlow.app
+ln -sf /usr/local/opt/pothosflow/bin/PothosFlow.app ~/Applications/PothosFlow.app
 
 #install SDR hardware support as needed
 brew install soapyremote
