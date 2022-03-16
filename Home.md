@@ -43,6 +43,7 @@ brew install soapyuhd
 brew install soapyredpitaya
 brew install soapyiris
 brew install limesuite
+brew install soapyplutosdr
 ```
 
 ## Python2 support
